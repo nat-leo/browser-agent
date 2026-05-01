@@ -9,7 +9,7 @@ from langchain_ollama import ChatOllama
 
 load_dotenv()
 
-OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://100.101.102.103:11434")
+OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
 
 llm = ChatOllama(
     model="gpt-oss:20b",
